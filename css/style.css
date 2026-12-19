@@ -96,3 +96,10 @@ input,textarea,select{font:inherit;padding:.72rem .9rem;border:1.5px solid #cbd5
 @media(max-width:760px){.hero-in{grid-template-columns:1fr;padding:2.4rem 0}.hero-phones{height:300px}.grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
 .nav{flex-wrap:wrap}.search{order:3;flex-basis:100%;max-width:none}.quick{grid-template-columns:1fr}.creator{flex-direction:column;text-align:center}}
 @media(max-width:420px){.grid{grid-template-columns:1fr 1fr}.visual{height:165px}.phone{width:72px;height:142px}.body h3{font-size:.9rem}.price{font-size:1.02rem}.features{grid-template-columns:1fr 1fr}}
+
+/* Real product photos */
+.visual{overflow:hidden}
+.visual .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;
+  background:#fff;padding:10px;box-sizing:border-box;transition:transform .35s}
+.card:hover .visual .pimg{transform:scale(1.05)}
+.visual .tag{z-index:2}
