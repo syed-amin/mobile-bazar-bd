@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile Bazar BD — Best Mobile Phone Shop in Bangladesh</title>
+<meta name="description" content="Buy latest smartphones in Bangladesh at best BDT prices. Apple, Samsung, Xiaomi, Vivo, Oppo and more with Cash on Delivery.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23059669'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>M</text></svg>">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="topbar">🚚 Cash on Delivery all over Bangladesh &nbsp;·&nbsp; 📞 Hotline: 09612-345678 &nbsp;·&nbsp; ✅ 100% Original Phones</div>
+<header class="header"><div class="wrap nav">
+<a class="logo" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="16" fill="url(#lg)"/><rect x="22" y="13" width="20" height="38" rx="5" fill="#fff"/><rect x="25" y="18" width="14" height="24" rx="2" fill="#0ea5e9"/><circle cx="32" cy="46" r="2.4" fill="#059669"/><path d="M14 44c6-8 12-12 18-12" stroke="#fbbf24" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+<span>Mobile <b>Bazar</b> <em>BD</em><small>সেরা দামে সেরা ফোন</small></span></a>
+<div class="search"><input id="search" type="search" placeholder="Search phone, brand… (e.g. iPhone 16)"><button id="searchBtn">🔍</button></div>
+<div class="actions">
+<button class="icon-btn" id="wishBtn" title="Wishlist">❤️<span class="badge" id="wishCount">0</span></button>
+<button class="cart-btn" id="cartBtn">🛒 Cart <span class="badge" id="cartCount">0</span></button>
+</div></div></header>
+
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-text"><span class="pill">🔥 Eid Mega Sale — Up to 15% OFF</span>
+<h1>Latest Smartphones<br>at <span>Best Price</span> in BD</h1>
+<p>120+ original phones from top 10 brands. Official warranty, easy EMI, Cash on Delivery &amp; bKash payment — delivered to your doorstep anywhere in Bangladesh.</p>
+<div class="hero-btns"><a href="#shop" class="btn">Shop Now ↓</a><a href="#brands" class="btn ghost">Browse Brands</a></div>
+<div class="stats"><div><b>120+</b><span>Phones</span></div><div><b>10</b><span>Top Brands</span></div><div><b>50k+</b><span>Happy Customers</span></div><div><b>4.8★</b><span>Rating</span></div></div></div>
+<div class="hero-phones" aria-hidden="true">
+<div class="hphone p1"><i></i><b>iPhone 16<br>Pro Max</b><span>৳1,89,999</span></div>
+<div class="hphone p2"><i></i><b>Galaxy S25<br>Ultra</b><span>৳1,64,999</span></div>
+<div class="hphone p3"><i></i><b>Redmi Note<br>14 Pro</b><span>৳34,999</span></div>
+</div></div></section>
+
+<section class="features wrap">
+<div>🚚<b>Fast Delivery</b><span>24–72 hours, all BD</span></div>
+<div>💵<b>Cash on Delivery</b><span>Pay at your door</span></div>
+<div>🛡️<b>Official Warranty</b><span>Brand warranty support</span></div>
+<div>↩️<b>7-Day Replacement</b><span>Easy exchange policy</span></div>
+</section>
+
+<main class="wrap" id="shop">
+<h2 id="brands" class="sec-title">Shop by Brand</h2>
+<div class="chips" id="brandChips"></div>
+<div class="toolbar">
+<p id="resultCount"></p>
+<label>Max Price <input type="range" id="priceRange" min="10000" max="220000" step="5000" value="220000"> <b id="priceLabel"></b></label>
+<select id="sort"><option value="pop">Sort: Popularity</option><option value="low">Price: Low → High</option><option value="high">Price: High → Low</option><option value="rating">Top Rated</option></select>
+</div>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty" hidden>No phones found. Try another brand or search.</p>
+</main>
+
+<section class="creator wrap"><img src="img/creator.svg" alt="Syed Amin Hussain">
+<div><small>CREATOR</small><h3>Created by Syed Amin Hussain</h3>
+<p>Mobile Bazar BD — a professional e-commerce project designed &amp; built by Syed Amin Hussain, Inventory Executive &amp; Digital Marketing Specialist.</p></div></section>
+
+<footer><div class="wrap foot">
+<div><h4>Mobile Bazar BD</h4><p>Your trusted mobile phone shop in Bangladesh. Original phones, best prices, fast delivery.</p></div>
+<div><h4>Quick Links</h4><a href="#shop">All Phones</a><a href="#brands">Brands</a><a href="#shop">Offers</a></div>
+<div><h4>Customer Care</h4><a href="#">Track Order</a><a href="#">Warranty Policy</a><a href="#">Return &amp; Refund</a><a href="#">EMI Facility</a></div>
+<div><h4>Contact</h4><p>📍 Sylhet-3100, Bangladesh<br>📞 09612-345678<br>✉️ support@mobilebazarbd.example</p></div>
+</div><p class="copy">© <span id="year"></span> Mobile Bazar BD · Created by Syed Amin Hussain</p></footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+<div class="drawer-head"><h3>🛒 Your Cart</h3><button class="x" data-close>✕</button></div>
+<div id="cartItems" class="cart-items"></div>
+<div class="cart-foot"><p>Subtotal <b id="subTotal">৳0</b></p><p>Delivery <b id="delCharge">৳0</b></p>
+<p class="grand">Total <b id="grandTotal">৳0</b></p>
+<button class="btn wide" id="checkoutBtn">Checkout →</button></div></aside>
+
+<div class="modal" id="quickModal" hidden><div class="modal-box">
+<button class="x" data-close>✕</button><div id="quickBody"></div></div></div>
+
+<div class="modal" id="checkoutModal" hidden><div class="modal-box">
+<button class="x" data-close>✕</button><h3>Checkout</h3>
+<form id="checkoutForm">
+<label>Full Name<input required name="name" placeholder="Your name"></label>
+<label>Mobile Number<input required name="phone" pattern="[0-9+ -]{11,15}" placeholder="01XXXXXXXXX"></label>
+<label>Delivery Address<textarea required name="address" rows="2" placeholder="House, Road, Area, District"></textarea></label>
+<label>Payment Method<select name="pay"><option>Cash on Delivery</option><option>bKash</option><option>Nagad</option><option>Card</option></select></label>
+<p class="grand">Payable Total <b id="payTotal"></b></p>
+<button class="btn wide">Place Order ✅</button></form>
+<div id="orderSuccess" hidden></div></div></div>
+
+<div class="toast" id="toast" hidden></div>
+<script src="js/app.js"></script></body></html>
